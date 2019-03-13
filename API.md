@@ -1,4 +1,4 @@
-# **Our API:** 
+##  **Our API:** 
 
 ### Heroku
 
@@ -11,7 +11,7 @@ Our application website on Heroku:
 
 https://natto.herokuapp.com/
 
-# **Endpoints:**
+## **Endpoints:**
 
 
 To be filled
