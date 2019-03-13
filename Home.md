@@ -1,11 +1,11 @@
 ##  **Welcome to the CMPUT404-project-socialdistribution wiki!**
 
-# **Application name:**
+ ### **Application name:**
 
-### Natto
+**Natto**
 
 
-# **Team members:**
+ ### **Team members:**
 
 Irene Gao
 
