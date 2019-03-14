@@ -7,9 +7,11 @@
 
  ### **Team members:**
 
+Wenhan Yang
+
+Iris Pan
+
 Irene Gao
 
 Xinyi Zhuang
-
-(Please add your names above or below, thanks)
 
