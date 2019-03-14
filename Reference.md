@@ -31,19 +31,19 @@ https://docs.djangoproject.com/en/2.1/topics/http/sessions/
 
 ## **UI:**
 
-Scroll back to top button:
+### Scroll back to top button
 
 https://www.w3schools.com/howto/howto_js_scroll_to_top.asp
 
-Center a background image:
+### Center a background image
 
 https://stackoverflow.com/questions/53065648/css-center-a-background-image-in-responsive-views
 
-CSS font-family:
+### CSS font-family
 
 https://www.w3schools.com/cssref/css_websafe_fonts.asp
 
-CSS color:
+### CSS color
 
 https://www.quackit.com/css/css_color_codes.cfm
 
