@@ -1,8 +1,11 @@
 ## **Code Base:**
-### Front end:   
+### Front end
+https://stackoverflow.com/questions/16562577/how-can-i-make-a-button-redirect-my-page-to-another-page  
 
-https://stackoverflow.com/questions/16562577/how-can-i-make-a-button-redirect-my-page-to-another-page    
-
+### Ajax  
+https://uofa-cmput404.github.io/cmput404-slides/08-AJAX.html#/9    
+https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/fetch   
+    
 ###  serializers    
 https://www.django-rest-framework.org/api-guide/serializers/    
 https://docs.djangoproject.com/en/2.1/topics/serialization/   
