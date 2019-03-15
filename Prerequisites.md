@@ -14,6 +14,10 @@
 
 `pip install Django==2.1.5 `
 
+**Requirement.txt**
+
+`pip install requirements.txt `
+
 **Create the tables in database:**
 
 `python manage.py migrate`
