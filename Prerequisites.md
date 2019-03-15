@@ -20,7 +20,7 @@
 
 **Create the tables in database:**
 
-`python manage.py migrate`
+`python manage.py migrate  --run-syncdb`
 
 **Create a user to log into the admin site:**
 
