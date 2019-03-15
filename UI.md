@@ -18,6 +18,8 @@ After click signup button, jump to this page and then you can manually return to
 
 Once you successfully login, you will get into your own homepage, and there is a navigation bar as a menu bar.
 
+topbutton: click to back to top of the page
+
 **Profile.html**
 
 Click profile on navigation bar, you will be able to view your personal information on this page.
