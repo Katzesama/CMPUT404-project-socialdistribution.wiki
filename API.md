@@ -12,6 +12,20 @@ Our application website on Heroku:
 https://natto.herokuapp.com/
 
 ## **Endpoints:**
-
-
-To be filled
+### Author
+* Signup
+* Login
+* Logout
+* View my own profile
+* Edit my own profile
+* View other's profile
+* Add posts
+* View all posts that were created by me (contains pagination)
+* Add comments to existing post
+* View comments of an existing post
+* Edit my post content
+* Delete my post
+### Server Admin
+* add/modify/remove user
+* Allow user to login after signup with my permission
+* Able to manage all users' posts
