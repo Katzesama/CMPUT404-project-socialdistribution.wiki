@@ -161,6 +161,19 @@ Vary: Accept
 ---
 ### Delete my post
 ---
+### Handle Friend Request
+**'friendrequest/view/'**   
+**Allow method:**     
+* Get: render a page of friend requests that are sent to the current user. 
+         
+**'friendrequest/'(API)**   
+**Allow method:** 
+* Get:
+'''
+'''
+* Post:
+* Put:
+---
 
 ## Server Admin
 ### Use '/admin' to login
