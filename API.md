@@ -34,13 +34,15 @@ https://natto.herokuapp.com/
 **'home/'**   
 **Allow method:**     
 * Get: render the home page for current user.  
-### View my own profile  
-----------
+---
+### View my own profile 
+--- 
 ### Edit my own profile
-----------
+---
 ### View other's profile
-----------
+---
 ### Add posts
+---
 ### View all posts that were created by me (contains pagination)  
 **'author/myPosts/views/'**   
 **Allow method:**     
@@ -95,6 +97,7 @@ Vary: Accept
     ]
 }
 ```
+---
 ### View other's posts that are visible to me   
 **'author/posts/views/'**   
 **Allow method:**     
@@ -105,11 +108,15 @@ Vary: Accept
 * Get:
 ```
 ```   
-
+---
 ### Add comments to existing post
+---
 ### View comments of an existing post
+---
 ### Edit my post content
+---
 ### Delete my post
+---
 
 ## Server Admin
 ### Use '/admin' to login
