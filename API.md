@@ -14,8 +14,8 @@ https://natto.herokuapp.com/
 # **Endpoints:**
 ## Author
 ### Signup   
-'signup/'   
-Accept method:    
+** 'signup/' **   
+** Accept method: **     
 * Get: render the default UserCreationForm.  
 * Post: post the default UserCreationForm to server.  
 ### Login  
