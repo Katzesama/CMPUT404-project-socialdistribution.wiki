@@ -15,7 +15,9 @@ https://natto.herokuapp.com/
 ## Author
 ---------
 ### Signup   
-----------
+
+***
+
 **'signup/'**   
 **Allow method:**     
 * Get: render the default UserCreationForm.  
