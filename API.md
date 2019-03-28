@@ -15,12 +15,23 @@ https://natto.herokuapp.com/
 ## Author
 ### Signup   
 **'signup/'**   
-**Accept method:**     
+**Allow method:**     
 * Get: render the default UserCreationForm.  
 * Post: post the default UserCreationForm to server.  
 ### Login  
+**'login/'**   
+**Allow method:**     
+* Get: render the default login page.  
+* Post: login as user and redirect to home page.  
 ### Logout  
-### View my own profile
+**'logout/'**   
+**Allow method:**     
+* Get: logout the session and redirect to logged out page.   
+### Home Page
+**'home/'**   
+**Allow method:**     
+* Get: render the home page for current user.  
+### View my own profile  
 ### Edit my own profile
 ### View other's profile
 ### Add posts
