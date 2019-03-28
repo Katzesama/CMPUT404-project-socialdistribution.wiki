@@ -38,9 +38,10 @@ https://natto.herokuapp.com/
 ### View all posts that were created by me (contains pagination)  
 **'author/myPosts/views/'**   
 **Allow method:**     
-* Get: render a page of posts created by the current user.  
-**'author/myPosts/'(API)**
-**Allow method:**     
+* Get: render a page of posts created by the current user. 
+         
+**'author/myPosts/'(API)**   
+**Allow method:**       
 * Get: 
 ```
 example return:   
@@ -88,7 +89,17 @@ Vary: Accept
     ]
 }
 ```
-### View other's posts that are visible to me  
+### View other's posts that are visible to me   
+**'author/posts/views/'**   
+**Allow method:**     
+* Get: render a page of posts that are visible to the current user. 
+         
+**'author/posts/'(API)**   
+**Allow method:**       
+* Get:
+```
+```   
+
 ### Add comments to existing post
 ### View comments of an existing post
 ### Edit my post content
