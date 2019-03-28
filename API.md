@@ -42,15 +42,15 @@ https://natto.herokuapp.com/
 **'author/myPosts/'(API)**
 **Allow method:**     
 * Get: 
----
-example return:
-HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-{
-    "query": "posts",
+```
+example return:   
+HTTP 200 OK   
+Allow: GET, HEAD, OPTIONS    
+Content-Type: application/json     
+Vary: Accept    
+     
+{     
+    "query": "posts",  
     "count": 1,
     "size": 50,
     "posts": [
@@ -87,7 +87,7 @@ Vary: Accept
         }
     ]
 }
----
+```
 ### View other's posts that are visible to me  
 ### Add comments to existing post
 ### View comments of an existing post
