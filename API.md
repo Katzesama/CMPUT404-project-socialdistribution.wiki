@@ -296,15 +296,168 @@ Vary: Accept
 **Allow method:**     
 * Get: render a page of friend requests that are sent to the current user. 
          
-**'friendrequest/'(API)**   
+**'friendrequest/'**   
 **Allow method:** 
-* Get:
 '''
 '''
-* Post:
-* Put:
----
+* Post: For local author, allows author to make a friend request. For remote user, check if user is authenticated, if so get the body of request and decide to create or update local friend request. 
 
+Remote user example data required:
+{
+"username": "123",
+"password": "password"
+}
+```
+example send data:
+{
+	"query":"friendrequest",
+	"author": {
+		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"host":"http://127.0.0.1:5454/",
+		"displayName":"Greg Johnson"
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+	},
+	"friend": {
+		"id":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e637281",
+		"host":"http://127.0.0.1:5454/",
+		"displayName":"Lara Croft",
+                "url":"http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+
+	}
+}
+```
+
+* Put: Not used anymore
+---
+###Remote user get data of a local server author
+**'author/<authorid>/'(API)**   
+For local user please login first.   
+For Remote user, please send the username and password of your server node in the request body.    
+**Allow method:**   
+*Get:   
+```  
+Remote user example data required:
+{
+"username": "123",
+"password": "password"
+}
+```  
+```
+example return:   
+HTTP 200 OK   
+Allow: GET, HEAD, OPTIONS    
+Content-Type: application/json     
+Vary: Accept   
+```
+```
+example send data:
+{
+  "id":"http://service/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+  "host":"http://127.0.0.1:5454/",
+  "displayName":"Lara",
+  "url":"http://127.0.0.1:5454/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+  "friends": [
+    {
+      "id":"http://127.0.0.1:5454/author/8d919f29c12e8f97bcbbd34cc908f19ab9496989",
+      "host":"http://127.0.0.1:5454/",
+      "displayName":"Greg",
+      "url": "http://127.0.0.1:5454/author/8d919f29c12e8f97bcbbd34cc908f19ab9496989"
+    }
+  ],
+```
+---
+###Ask a service if anyone in the list is a friend
+**'author/<authorid>/friends'(API)**     
+For Remote user, please send the username and password of your server node in the request body.    
+**Allow method:**   
+*Get:
+```  
+Remote user example data required:
+{
+"username": "123",
+"password": "password"
+}
+``` 
+```
+example return:   
+HTTP 200 OK   
+Allow: GET, HEAD, OPTIONS    
+Content-Type: application/json     
+Vary: Accept   
+```
+``` 
+example send data:
+{
+	"query":"friends",
+	# Array of Author UUIDs
+	"authors":[
+		"http://host3/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"http://host2/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
+	]
+}
+``` 
+*Post: ask a service if anyone in the list is a friend
+``` 
+Remote user example data required:
+{
+"username": "123",
+"password": "password"
+}
+``` 
+``` 
+example send data:
+{
+	"query":"friends",
+	"author":"<authorid>",
+	# Array of Author ids
+	"authors": [
+	    "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+		"http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891",
+		"...",
+		"...",
+		"..."
+  	]
+}
+``` 
+---
+###Ask a service if 2 authors are friends
+**'author/<authorid1>/friends/<service2>/author/<authorid2>/'(API)**
+Local user must login first     
+For Remote user, please send the username and password of your server node in the request body.    
+**Allow method:**   
+*Get:
+```  
+Remote user example data required:
+{
+"username": "123",
+"password": "password"
+}
+``` 
+```
+example return:   
+HTTP 200 OK   
+Allow: GET, HEAD, OPTIONS    
+Content-Type: application/json     
+Vary: Accept   
+```
+```
+example response data
+{	"query":"friends",
+        # Array of Author UUIDs
+        "authors":[
+            "http://127.0.0.1:5454/author/de305d54-75b4-431b-adb2-eb6b9e546013",
+            "http://127.0.0.1:5454/author/ae345d54-75b4-431b-adb2-fb6b9e547891"
+        ],
+        # boolean true or false
+        "friends": true
+}
+```
+
+
+
+
+
+---
 ## Server Admin
 ### Use '/admin' to login
 * add/modify/remove user
