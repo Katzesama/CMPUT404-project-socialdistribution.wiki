@@ -215,12 +215,81 @@ Vary: Accept
 ```   
 ---
 ### Add comments to existing post
+**'posts/<uuid:post_id>/comments/view/add_comment/'**   
+**Allow method:**
+* Post:
+if you are remote user please send the username and password of your server node in the request body.
+```  
+Remote user example data required:
+{
+"username": "123",
+"password": "password",
+}
+```
+```
+expected send data:
+"comment":
+        {
+            "id": "78ad9c4a-1285-4611-9f75-4725acdd2e4b",
+            "author": {
+                "id": "e7a1ea93-8905-4dde-874b-79a3cf2d57d9",
+                "host": "http://natto.herokuapp.com",
+                "displayName": "123",
+                "url": "http://natto.herokuapp.com/author/e7a1ea93-8905-4dde-874b-79a3cf2d57d9",
+                "github": null,
+                "firstName": "",
+                "lastName": "",
+                "email": "",
+                "bio": "",
+                "image": "default.img",
+                "user": 3
+            },
+            "contentType": "text/plain",
+            "comment": "hihi",
+            "published": "2019-03-29T17:39:55.624565Z",
+            "post_id": "1e1eb041-9208-47c2-9c51-504f78e5f219"
+        }
+```
 ---
 ### View comments of an existing post
----
-### Edit my post content
----
-### Delete my post
+**'posts/<uuid:post_id>/comments/'**   
+**Allow method:** 
+* Get:
+```
+example return:
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "query": "comments",
+    "count": 1,
+    "size": 50,
+    "comments": [
+        {
+            "id": "78ad9c4a-1285-4611-9f75-4725acdd2e4b",
+            "author": {
+                "id": "e7a1ea93-8905-4dde-874b-79a3cf2d57d9",
+                "host": "http://natto.herokuapp.com",
+                "displayName": "123",
+                "url": "http://natto.herokuapp.com/author/e7a1ea93-8905-4dde-874b-79a3cf2d57d9",
+                "github": null,
+                "firstName": "",
+                "lastName": "",
+                "email": "",
+                "bio": "",
+                "image": "default.img",
+                "user": 3
+            },
+            "contentType": "text/plain",
+            "comment": "hihi",
+            "published": "2019-03-29T17:39:55.624565Z",
+            "post_id": "1e1eb041-9208-47c2-9c51-504f78e5f219"
+        }
+    ]
+}
+```
 ---
 ### Handle Friend Request
 **'friendrequest/view/'**   
