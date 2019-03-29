@@ -24,9 +24,16 @@ https://natto.herokuapp.com/
 ### View all posts that were created by me (contains pagination)  
 **'author/myPosts/'**   
 **Allow method:**       
-* Get: 
-For local user please login first.
-For Remote user, please send the username and password of your server node in the request body.
+* Get:   
+For local user please login first.   
+For Remote user, please send the username and password of your server node in the request body.   
+```  
+Remote user example data required:
+{
+"username": "123",
+"password": "password"
+}
+```  
 ```
 example return:   
 HTTP 200 OK   
@@ -78,6 +85,16 @@ Vary: Accept
 **'author/posts/'(API)**   
 **Allow method:**       
 * Get:
+For local user please login first.   
+For Remote user, please send the username and password of your server node and also your author id in the request body.
+```  
+Remote user example data required:
+{
+"username": "123",
+"password": "password",
+"id": "e7a1ea93-8905-4dde-874b-79a3cf2d57d9"
+}
+```
 ```
 expected return:
 HTTP 200 OK
