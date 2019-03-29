@@ -11,30 +11,8 @@ Our application website on Heroku:
 
 https://natto.herokuapp.com/
 
-# **Endpoints:**
+# **API Endpoints:**
 ## Author
-### Signup   
-**'signup/'**   
-**Allow method:**     
-* Get: render the default UserCreationForm.  
-* Post: post the default UserCreationForm to server.  
----
-### Login  
-**'login/'**   
-**Allow method:**     
-* Get: render the default login page.  
-* Post: login as user and redirect to home page. 
---- 
-### Logout  
-**'logout/'**   
-**Allow method:**     
-* Get: logout the session and redirect to logged out page.   
----
-### Home Page
-**'home/'**   
-**Allow method:**     
-* Get: render the home page for current user.  
----
 ### View my own profile 
 --- 
 ### Edit my own profile
@@ -44,13 +22,11 @@ https://natto.herokuapp.com/
 ### Add posts
 ---
 ### View all posts that were created by me (contains pagination)  
-**'author/myPosts/views/'**   
-**Allow method:**     
-* Get: render a page of posts created by the current user. 
-         
-**'author/myPosts/'(API)**   
+**'author/myPosts/'**   
 **Allow method:**       
 * Get: 
+For local user please login first.
+For Remote user, please send the username and password of your server node in the request body.
 ```
 example return:   
 HTTP 200 OK   
@@ -98,11 +74,7 @@ Vary: Accept
 }
 ```
 ---
-### View other's posts that are visible to me   
-**'author/posts/views/'**   
-**Allow method:**     
-* Get: render a page of posts that are visible to the current user. 
-         
+### View other's posts that are visible to me          
 **'author/posts/'(API)**   
 **Allow method:**       
 * Get:
