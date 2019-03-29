@@ -329,7 +329,7 @@ example send data:
 
 * Put: Not used anymore
 ---
-###Remote user get data of a local server author
+### Remote user get data of a local server author
 **'author/<authorid>/'(API)**   
 For local user please login first.   
 For Remote user, please send the username and password of your server node in the request body.    
@@ -366,7 +366,7 @@ example send data:
   ],
 ```
 ---
-###Ask a service if anyone in the list is a friend
+### Ask a service if anyone in the list is a friend
 **'author/<authorid>/friends'(API)**     
 For Remote user, please send the username and password of your server node in the request body.    
 **Allow method:**   
@@ -420,7 +420,7 @@ example send data:
 }
 ``` 
 ---
-###Ask a service if 2 authors are friends
+### Ask a service if 2 authors are friends
 **'author/<authorid1>/friends/<service2>/author/<authorid2>/'(API)**
 Local user must login first     
 For Remote user, please send the username and password of your server node in the request body.    
