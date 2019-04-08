@@ -329,6 +329,20 @@ example send data:
 
 * Put: Not used anymore
 ---
+### Update Friend Request       
+**'updatefriend/'**   
+**Allow method:** 
+* Post: 
+```
+example send data:
+{
+    'decision': decision,
+    'friend_url': JSON.stringify(friend_url)
+}
+```
+
+* Put: Not used anymore
+---
 ### Remote user get data of a local server author
 **'author/<authorid>/'(API)**   
 For local user please login first.   
